@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Pink Floyd</title>
+    <meta name="description" content="Explore a história da icônica banda britânica Pink Floyd através de uma linha do tempo interativa e visualmente atraente.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <span id="marcador-topo" aria-hidden="true"></span>
+
+    <div class="barra-de-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progresso de leitura"></div>
+
+    <main>
+        <h1>
+            Pink Floyd 
+            <span>Time</span>line <span aria-hidden="true">🌈</span>
+        </h1>
+
+        <div class="timeline">
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="1965">1965</time>: A Fundação</h2>
+                    <p>Syd Barrett, Nick Mason, Roger Waters e Richard Wright formam a banda em Londres. O nome surgiu da junção de dois músicos de blues: Pink Anderson e Floyd Council. Era o início da psicodelia britânica.</p>
+                </div>
+            </article>
+
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="1967">1967</time>: The Piper at the Gates of Dawn</h2>
+                    <p>O álbum de estreia. Liderado pela criatividade caótica de Syd Barrett, o disco definiu o rock espacial. Músicas como "Interstellar Overdrive" mostraram que eles não eram uma banda comum.</p>
+                </div>
+            </article>
+
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="1973">1973</time>: The Dark Side of the Moon</h2>
+                    <p>A obra-prima absoluta. Com David Gilmour já consolidado na guitarra, este álbum explorou temas como loucura, ganância e tempo. Ficou nas paradas da Billboard por incríveis 741 semanas.</p>
+                </div>
+            </article>
+
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="1979">1979</time>: The Wall</h2>
+                    <p>Uma ópera rock monumental concebida por Roger Waters. O álbum conta a história de "Pink", um astro do rock que constrói um muro psicológico para se isolar do mundo. O show ao vivo incluía a construção de um muro real no palco.</p>
+                </div>
+            </article>
+
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="1994">1994</time>: The Division Bell</h2>
+                    <p>Já sem Roger Waters, a banda liderada por Gilmour lança seu último álbum de estúdio do século XX. O tema central é a comunicação (ou a falta dela), simbolizada pelas cabeças de metal na capa icônica.</p>
+                </div>
+            </article>
+
+            <article class="evento" data-anime="timeline">
+                <div class="conteudo">
+                    <h2><time datetime="2014">2014</time>: The Endless River</h2>
+                    <p>O capítulo final. Descrito como o "canto do cisne" da banda, é uma homenagem ao tecladista Richard Wright (falecido em 2008). Composto majoritariamente por músicas instrumentais e ambientais, encerrou oficialmente a discografia.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <a href="#marcador-topo" id="botao-topo" aria-label="Voltar ao topo">↑</a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
